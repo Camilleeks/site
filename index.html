@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="preload" as="image" href="assets/slide1.jpg">
+  <link rel="preload" as="image" href="assets/slide2.jpg">
+  <link rel="preload" as="image" href="assets/slide3.jpg">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Camille — Accès Privé Officiel</title>
+  <meta name="description" content="Page vitrine 18+ soft & élégante pour Camille. Accès privé, abonnements Stripe, teasers suggestifs. Pas de nudité explicite hébergée ici." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Camille — Accès Privé" />
+  <meta property="og:description" content="Rejoins l'univers privé : contenu exclusif, coulisses, messages. 18+" />
+  <meta property="og:image" content="assets/cover.jpg" />
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root{--bg-red-1:#7a0010;--bg-red-2:#b30026;--bg-red-3:#330006;--text:#fff7f8;--muted:#ffd9df;--accent:#ff4d6d;--accent-2:#ff9aa2;--card:rgba(255,255,255,.04);--card-strong:rgba(255,255,255,.06);--card-border:rgba(255,255,255,.14);--shadow:0 10px 30px rgba(0,0,0,.45);--radius:18px}
+    *{box-sizing:border-box} html,body{height:100%}
+    body{margin:0;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;background:
+      url("data:image/svg+xml;utf8,      <svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'>        <rect width='64' height='64' fill='none'/>                        <g fill='rgba(0,0,0,0.32)' font-size='10' font-family='Arial, Helvetica, sans-serif'>                            </g>                      </svg>") repeat,
+      radial-gradient(60% 60% at 10% 10%, var(--bg-red-2) 0%, var(--bg-red-1) 35%),
+      linear-gradient(120deg, var(--bg-red-1), var(--bg-red-3));background-attachment:fixed;line-height:1.55}
+    a{color:inherit;text-decoration:none} img{max-width:100%;display:block}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    header{position:sticky;top:0;z-index:30;backdrop-filter:saturate(180%) blur(8px);background:linear-gradient(to right,rgba(0,0,0,.45),rgba(0,0,0,.25));border-bottom:1px solid var(--card-border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow);border:2px solid var(--card-border)}
+    .brand .title{font-weight:800;letter-spacing:.3px}
+    .nav a.link{opacity:.9;transition:.2s ease}.nav a.link:hover{opacity:1}
+    .nav .cta{padding:10px 14px;background:linear-gradient(135deg,var(--accent),var(--accent-2));border-radius:12px;font-weight:800;box-shadow:var(--shadow)}
+    .hero{padding:62px 0 28px}.hero .inner{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}@media(max-width:900px){.hero .inner{grid-template-columns:1fr}}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--card-border);border-radius:999px;background:var(--card);font-size:12px;letter-spacing:.2px}
+    h1{font-size:clamp(28px,3.6vw,48px);margin:12px 0 8px}.subtitle{color:var(--muted)}
+    .hero .card{background:var(--card-strong);border:1px solid var(--card-border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+    .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid var(--card-border);background:var(--card);font-weight:800}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));border:0}
+    @media(max-width:640px){}
+    .slide img{width:100%;height:100%;object-fit:cover}
+    .section{padding:38px 0}.section h2{font-size:clamp(22px,2.4vw,32px);margin:0 0 12px}.muted{color:var(--muted);margin:0 0 18px}
+    .pricing{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:860px){.pricing{grid-template-columns:repeat(3,1fr)}}
+    .price-card{background:var(--card-strong);border:1px solid var(--card-border);border-radius:16px;padding:16px;box-shadow:var(--shadow)}.price{font-size:28px;font-weight:900}.note{font-size:12px;opacity:.85}
+    .offer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}@media(max-width:880px){.offer-grid{grid-template-columns:1fr}}
+    .card{background:var(--card-strong);border:1px solid var(--card-border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}.list{margin:10px 0 0;padding:0 0 0 18px}
+    .grid{display:grid;gap:14px}.grid.gallery{grid-template-columns:repeat(2,1fr)}@media(min-width:900px){.grid.gallery{grid-template-columns:repeat(3,1fr)}}
+    .tile{position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--card-border);background:var(--card)}
+    .tile img{width:100%;height:360px;object-fit:cover;transition:transform .35s ease;filter:saturate(1.05);image-rendering:optimizeQuality}.tile:hover img{transform:scale(1.04)}
+    .tile .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,.0));display:flex;align-items:end;padding:12px}
+    .tile .caption{font-size:14px;opacity:.9}.tile button{all:unset;position:absolute;inset:0;cursor:pointer}
+    footer{padding:28px 0 40px;border-top:1px solid var(--card-border);margin-top:24px}
+    .age-gate{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.7);backdrop-filter:blur(8px)}.age-gate.show{display:flex}
+    .age-modal{width:min(560px,92%);background:var(--card-strong);border:1px solid var(--card-border);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.age-modal h3{margin:4px 0 4px}.age-actions{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    dialog#lightbox{border:0;padding:0;width:min(1100px,95%);background:transparent} dialog::backdrop{background:rgba(0,0,0,.85)}
+    .lightbox-inner{position:relative}.lightbox-inner img{width:100%;height:auto;border-radius:12px}.close-x{position:absolute;top:8px;right:8px;background:var(--card-strong);border:1px solid var(--card-border);border-radius:10px;padding:6px 10px;cursor:pointer}
+    .marquee{position:relative;overflow:hidden;border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border);margin-top:8px}
+    .marquee .row{display:flex;gap:10px;align-items:center;animation:scroll 45s linear infinite;will-change:transform}
+    .marquee .row:nth-child(2){animation-delay:-22.5s}
+    .marquee img{height:140px;width:auto;border-radius:12px;border:1px solid var(--card-border);box-shadow:var(--shadow);object-fit:cover}
+    @media(min-width:900px){.marquee img{height:180px}}
+    @keyframes scroll{from{transform:translateX(0)} to{transform:translateX(-100%)}}
+      .signature{color:var(--muted);font-style:italic;margin-top:6px;}
+  </style>
+</head>
+<body>
+  <div class="age-gate" id="ageGate" aria-modal="true" role="dialog">
+    <div class="age-modal">
+      <span class="badge">Avertissement 18+</span>
+      <h3>Contenu réservé aux adultes — soft, suggestif, sans nudité explicite ici.</h3>
+      <p class="muted">En entrant, tu confirmes avoir 18 ans ou plus et accepter de voir des visuels sensuels.</p>
+      <div class="age-actions">
+        <button class="btn primary" id="enterBtn">J’ai 18+ — Entrer</button>
+        <a class="btn" href="https://www.google.com" rel="nofollow">Quitter</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <nav class="container nav" aria-label="Navigation principale">
+      <div class="brand">
+        <img class="avatar" src="assets/avatar.jpg" alt="Avatar de Camille" />
+        <div class="title">Camille — Accès Privé</div>
+      </div>
+      <div style="display:flex; gap:16px; align-items:center;">
+        <a class="link" href="#about">À propos</a>
+        <a class="link" href="#offers">Offres</a>
+        <a class="link" href="#gallery">Galerie</a>
+        <a class="cta" href="#subscribe">Rejoindre maintenant</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="inner">
+        <div>
+          <span class="badge">Soft • Sensuel • 18+</span>
+          <h1>Accès exclusif - entre dans mon Telegram privé</h1>
+          <div class="actions">
+            <a class="btn primary" href="#subscribe">Accès immédiat</a>
+          </div>
+        </div>
+        <div class="card">
+          
+<strong>Ce qui t’attend</strong>
+<p class="muted" style="margin:10px 0 6px">
+  Tu en as marre du faux, des promesses vides et du soft qui ne mène nulle part ?
+  Ici, tu entres dans <b>mon espace le plus intime</b> : tout est réel, sans filtre et sans limite.
+</p>
+<ul class="list">
+  <li>Des centaines de contenus hard exclusifs - que tu ne verras nulle part ailleurs</li>
+  <li>Mon contact perso - je réponds en priorité</li>
+  <li>Tes envies les plus osées - j’essaie de les réaliser dans la limite du possible</li>
+  <li>Et si le feeling est là - des rencontres réservées à mes vrais VIP</li>
+</ul>
+
+<p class="note">*Selon disponibilité/conditions. Toujours 18+, consentement & respect.</p>
+        </div>
+      </div>
+    </section>
+<section id="offers" class="section container">
+      <h2>Mes univers</h2>
+      <p class="muted">Dans l’espace privé : plus intense, plus direct, plus toi & moi. Je priorise tes messages et je réalise tes demandes personnalisées* lorsque c’est possible.</p>
+      <div class="offer-grid">
+        <div class="card">
+<h2>Menu d’envies</h2>
+<ul class="list">
+  <li>Vidéos ultra hard - sans censure, sans limite.</li>
+  <li>Photos privées jamais publiées ailleurs.</li>
+  <li>Mon contact perso - je réponds en priorité.</li>
+  <li>Vidéos & demandes personnalisées* (tu choisis le scénario, je l’exécute).</li>
+  <li>Jeux avec sextoys, squirt, gorges profondes réelles…</li>
+  <li>Duo exclusif (partenaires invités, réalités plus sauvages).</li>
+  <li>BDSM, domination, jeux interdits… si tu oses.</li>
+  <li>Fétichisme (pieds, bas, talons - tout ce que tu kiffes).</li>
+  <li>Discussions longues et intimes - pas de filtre, que du vrai.</li>
+  <li>Rencontres possibles sous conditions (feeling, respect, VIP).</li>
+  <li>Bonus surprise chaque mois, rien que pour mes abonnés.</li>
+</ul>
+<p class="note">*Selon disponibilité/conditions. Toujours 18+, consentement & respect.</p>
+
+          <p class="note">Rencontres sous conditions : être abonné VIP et selon limites & disponibilité. Toujours avec respect & consentement.</p>
+        </div>
+        <div class="card" style="padding:0; overflow:hidden">
+          <img src="assets/offer-side.jpg" alt="Camille — portrait artistique" style="height:100%; width:100%; object-fit:cover; object-position:center"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="subscribe" class="section container">
+      <h2>Débloque l’accès privé maintenant</h2>
+      <p class="muted">Entre dans mon monde exclusif : tout est à toi dès le premier jour, et je t’offre encore plus si tu restes.</p>
+
+      <div class="pricing">
+        <div class="price-card">
+          <div class="price">9,97€ <small>/mois</small></div>
+          <p>Entre discrètement, profite des DM, et reçois le lien privé tout de suite après paiement.</p>
+          <a class="btn primary" href="https://buy.stripe.com/eVqbJ0gV56O97098EDbo40l" target="_blank" rel="noopener">Rejoindre — 1 mois</a>
+        </div>
+        <div class="price-card">
+          <div class="price">24,97€ <small>/3 mois</small></div>
+          <p>3 mois de tentation douce. Le meilleur ratio plaisir/prix si tu veux t’installer.</p>
+          <a class="btn primary" href="https://buy.stripe.com/dRm7sK8oz3BX98h4onbo40m" target="_blank" rel="noopener">Rejoindre — 3 mois</a>
+        </div>
+        <div class="price-card">
+          <div class="price">49,57€ <small>/6 mois</small></div>
+          <p>Version long terme : accès, priorités, et surprises réservées aux habitués.</p>
+          <a class="btn primary" href="https://buy.stripe.com/9B6dR8dIT2xT3NX4onbo40n" target="_blank" rel="noopener">Rejoindre — 6 mois</a>
+        </div>
+      </div>
+</section>
+
+    <section id="about" class="section container">
+      <h2>À propos</h2>
+      <p class="muted">Ici, je garde tout soft. Dans le privé, on va beaucoup plus loin, plus profond mais toujours avec élégance et respect. Tu aimes la tension, les chuchotements et les coulisses ? Tu es au bon endroit.</p>
+      <p class="signature">— Camille, réalisatrice de tous tes désirs</p>
+
+    </section>
+
+    <section id="gallery" class="section container">
+      <h2>Teasers (soft)</h2>
+      <div class="grid gallery">
+        <figure class="tile">
+          <img src="assets/g1.jpg" alt="Camille — indoor" loading="lazy" style="object-position:center 35%" />
+          <figcaption class="overlay"><span class="caption">Sauvage</span></figcaption>
+          <button class="open" data-full="assets/g1.jpg" aria-label="Agrandir l’image 1"></button>
+        </figure>
+        <figure class="tile">
+          <img src="assets/g2.jpg" alt="Camille — noir & transparent" loading="lazy" />
+          <figcaption class="overlay"><span class="caption">Sensuel</span></figcaption>
+          <button class="open" data-full="assets/g2.jpg" aria-label="Agrandir l’image 2"></button>
+        </figure>
+        <figure class="tile">
+          <img src="assets/g3.jpg" alt="Camille — détail peau" loading="lazy" style="object-position:center 25%"/>
+          <figcaption class="overlay"><span class="caption">Fantasme</span></figcaption>
+          <button class="open" data-full="assets/g3.jpg" aria-label="Agrandir l’image 3"></button>
+        </figure>
+        <figure class="tile">
+          <img src="assets/g4.jpg" alt="Camille — plage" loading="lazy" />
+          <figcaption class="overlay"><span class="caption">Hardcore</span></figcaption>
+          <button class="open" data-full="assets/g4.jpg" aria-label="Agrandir l’image 4"></button>
+        </figure>
+        <figure class="tile">
+          <img src="assets/g5.jpg" alt="Camille — boudoir" loading="lazy" />
+          <figcaption class="overlay"><span class="caption">Jouissance</span></figcaption>
+          <button class="open" data-full="assets/g5.jpg" aria-label="Agrandir l’image 5"></button>
+        </figure>
+        <figure class="tile">
+          <img src="assets/g6.jpg" alt="Camille — réveil" loading="lazy" />
+          <figcaption class="overlay"><span class="caption">Humide</span></figcaption>
+          <button class="open" data-full="assets/g6.jpg" aria-label="Agrandir l’image 6"></button>
+        </figure>
+      </div>
+    </section>
+</main>
+
+  <footer>
+    <div class="container">
+      <p class="muted">© <span id="year"></span> Camille. 18+ uniquement. Aucun contenu explicite n’est hébergé ici. Paiements sécurisés via Stripe.</p>
+      <p class="muted">Un souci ou pas reçu le lien privé ? Contacte <a href="https://instagram.com/camille_eks" target="_blank" rel="noopener">@camille_eks</a> sur Instagram.</p>
+      <p class="muted">Respect, consentement & lois locales avant tout.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Aperçu grand format">
+    <div class="lightbox-inner">
+      <button class="close-x" id="closeLightbox" aria-label="Fermer l’aperçu">✕</button>
+      <img id="lightboxImg" src="" alt="Aperçu de l’image" />
+    </div>
+  </dialog>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const ageGate = document.getElementById('ageGate'); const enterBtn = document.getElementById('enterBtn'); const verified = localStorage.getItem('ageVerified');
+    if(!verified){ ageGate.classList.add('show'); }
+    enterBtn?.addEventListener('click', () => { localStorage.setItem('ageVerified', 'true'); ageGate.classList.remove('show'); });
+    const dlg = document.getElementById('lightbox'); const dlgImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.tile .open').forEach(btn => { btn.addEventListener('click', () => { dlgImg.src = btn.dataset.full; dlg.showModal(); }); });
+    document.getElementById('closeLightbox').addEventListener('click', ()=> dlg.close()); dlg.addEventListener('click', (e)=>{ if(e.target === dlg) dlg.close(); });
+    const track = document.getElementById('track'); let idx = 0; setInterval(()=>{ idx = (idx + 1) % track.children.length; track.style.transform = `translateX(-${idx * 100}%)`; track.style.transition = 'transform .6s ease'; }, 4300);
+  </script>
+</body>
+</html>
